@@ -1,0 +1,6 @@
+{
+  "name": "MOTORGUARD 360",
+  "description": "AI-Powered Industrial Motor Monitoring & Predictive Diagnostics platform integrating multi-sensor ESP32 telemetry, interactive 3D motor visualization, and Gemini Vision diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
